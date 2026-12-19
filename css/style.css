@@ -211,7 +211,7 @@ li {
     padding: 3px 0;
 }
 
-section h2 + ul {
+section p + ul {
     margin-top: 5px;
 }
 
