@@ -1,1 +1,56 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW | Enquiry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>BMW</h1>
+    <p>Explore the BMW Car Collection</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="specifications.html">Specifications</a>
+        <a href="enquiry.html">Enquiry</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+<main>
+    <section>
+        <h2>Customer Enquiry</h2>
+        <p>Fill out the form below to enquire about a BMW model.</p>
+        <form id="enquiryForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone">
+            <br><br>
+            <label for="model">Select BMW Model:</label>
+            <select id="model" name="model" required>
+                <option value="">Choose a model</option>
+                <option value="BMW 3 Series">BMW 3 Series</option>
+                <option value="BMW 5 Series">BMW 5 Series</option>
+                <option value="BMW 7 Series">BMW 7 Series</option>
+            </select>
+            <br><br>
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <br><br>
+            <button type="submit">Submit Enquiry</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+</main>
+<footer>
+    <p>BMW Car Catalogue | Student Project 2026</p>
+    <p>This is an educational project and is not affiliated with BMW.</p>
+</footer>
+</body>
+</html>
